@@ -1,7 +1,5 @@
 # Job Fraud Detection with BERT and BiLSTM Experiments
 
-**Bintang Hutagalung**
-
 Saya menguji dua formulasi klasifikasi teks untuk membedakan lowongan kerja legitimate dan fraudulent. Keduanya memakai `bert-base-uncased` sebagai representasi bahasa, tetapi cara representasi BERT diteruskan ke BiLSTM berbeda. Satu eksperimen meneruskan sequence output BERT ke BiLSTM, sedangkan eksperimen lain mengambil CLS embedding terlebih dahulu, melakukan SMOTE pada embedding training, lalu memasukkannya ke dua BiLSTM. Saya mempertahankan kedua eksperimen karena perbedaannya material terhadap apa yang sebenarnya dipelajari model, termasuk kegagalan implementasi yang membuat salah satu notebook tidak menghasilkan evaluasi klasifikasi yang valid.
 
 ## Data yang tercatat dalam eksperimen
