@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data and generated datasets
+DataSet.csv
+Processed_Data.csv
+ProcessedData.csv
+
+# Trained model artifacts
+*.keras
+*.h5
+
+# Generated training figures
+BERT+LSTM_training_metrics.png
+BERT+CNN_training_metrics.png
+
+# Local environment and secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and caches
+*.log
+.cache/

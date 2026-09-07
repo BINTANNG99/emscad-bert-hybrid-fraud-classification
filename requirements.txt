@@ -1,0 +1,7 @@
+pandas
+numpy
+beautifulsoup4
+tensorflow
+scikit-learn
+transformers
+matplotlib
