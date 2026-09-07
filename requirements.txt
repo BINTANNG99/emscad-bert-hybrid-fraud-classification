@@ -1,0 +1,8 @@
+beautifulsoup4
+matplotlib
+numpy
+pandas
+scikit-learn
+seaborn
+tensorflow
+transformers
