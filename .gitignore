@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Notebook
+.ipynb_checkpoints/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local environment and credentials
+.env
+.env.*
+
+# Dataset not included until provenance / redistribution terms are verified
+DataSet.csv
+
+# Generated artifacts from the current scripts
+bert_lstm_model.h5
+bert_lstm_job_fraud_model/
+bert_lstm_recruitment_fraud_model/
+training_history.png
+roc_curve.png
+pr_curve.png
+confusion_matrix.png
