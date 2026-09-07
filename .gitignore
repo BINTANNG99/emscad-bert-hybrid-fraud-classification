@@ -1,0 +1,12 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+*.csv
+*.keras
+*_training_metrics_balanced.png
+.DS_Store
+desktop.ini
