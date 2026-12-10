@@ -114,3 +114,11 @@ Dependency Python yang terlihat dari source dicantumkan di `requirements.txt`. V
 [5] TensorFlow, “tf.keras.losses.BinaryCrossentropy.” [Online]. Available: https://www.tensorflow.org/api_docs/python/tf/keras/losses/BinaryCrossentropy. [Accessed: Sep. 8, 2026].
 
 [6] Scikit-learn, “StratifiedKFold.” [Online]. Available: https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedKFold.html. [Accessed: Sep. 8, 2026].
+
+## Merged experiments
+
+Related experiments from earlier repositories were consolidated here. Each is preserved with its full commit history on its own branch:
+
+- [`merged/fake-job-posting-detection-bert`](https://github.com/BINTANNG99/emscad-bert-hybrid-fraud-classification/tree/merged/fake-job-posting-detection-bert), formerly `BINTANNG99/fake-job-posting-detection-bert`
+- [`merged/fraudulent-job-posting-bert-bilstm-cnn`](https://github.com/BINTANNG99/emscad-bert-hybrid-fraud-classification/tree/merged/fraudulent-job-posting-bert-bilstm-cnn), formerly `BINTANNG99/fraudulent-job-posting-bert-bilstm-cnn`
+- [`merged/job-fraud-bert-bilstm-experiments`](https://github.com/BINTANNG99/emscad-bert-hybrid-fraud-classification/tree/merged/job-fraud-bert-bilstm-experiments), formerly `BINTANNG99/job-fraud-bert-bilstm-experiments`
